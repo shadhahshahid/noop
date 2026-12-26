@@ -18,6 +18,9 @@
 # 1.8.7 added. Nothing is published: the app is a workflow artifact only. It is ad-hoc signed (this
 # fork has no Apple Developer ID), so macOS warns the first time it is opened. Its build number sits
 # just above the official 1.8.7 (106), so the updater offers only a NEWER official release.
+#
+# It fixes the Mac side only: the AltStore app on the phone signs in with the same library and needs
+# its own fix. Until then, hold Option in the AltServer menu and use "Sideload .ipa...".
 name: Custom AltServer build (sign-in fix)
 
 on:
