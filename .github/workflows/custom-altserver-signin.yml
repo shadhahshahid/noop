@@ -24,13 +24,13 @@ on:
   workflow_dispatch:
   push:
     branches: ['claude/**']
-    paths: ['.github/workflows/custom-altserver-build.yml']
+    paths: ['.github/workflows/custom-altserver-signin.yml']
 
 permissions:
   contents: read
 
 concurrency:
-  group: custom-altserver-build
+  group: custom-altserver-signin
   cancel-in-progress: true
 
 env:
